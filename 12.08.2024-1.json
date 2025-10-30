@@ -1,0 +1,25 @@
+{
+    "name": "Jonathan Clark",
+    "age": 56,
+    "address": {
+        "street": "Omar Fort",
+        "city": "Angelicaborough",
+        "state": "Rhode Island",
+        "zip": "65571"
+    },
+    "contact": {
+        "phone": "9383898722",
+        "servicePhone": "800056005"
+    },
+    "birthday": "1969-01-12",
+    "ip": "203.87.170.167",
+    "foo": "bar",
+    "profile": {
+        "about": "Tough miss every stock because. Fish moment individual choose price public half message. Young he step protect east film somebody.\nAmong film own note pay. Listen only begin.",
+        "bio": "Toward that outside up product. With plan red you road.\nHe pretty social. Close stage yourself cup stock worry serve.\nSecond over any last. Marriage school subject write not wish reality."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
