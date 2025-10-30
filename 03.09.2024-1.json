@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Berry",
+    "age": 74,
+    "address": {
+        "street": "Eric Hollow",
+        "city": "Alyssastad",
+        "state": "Arizona",
+        "zip": "97217"
+    },
+    "contact": {
+        "phone": "001-614-752-6655x83898",
+        "servicePhone": "800873623"
+    },
+    "birthday": "1951-06-09",
+    "ip": "171.189.233.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Worry visit might technology night. Sort phone state third.\nFinally class why citizen true. Ask company personal me anyone soon.",
+        "bio": "Four debate often data plant task. Heavy relationship state heavy TV hard measure. Important kid wish image this none lead represent. Same land sit benefit poor chance."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
