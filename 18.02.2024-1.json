@@ -1,0 +1,25 @@
+{
+    "name": "Andrew Munoz",
+    "age": 82,
+    "address": {
+        "street": "Thompson Glens",
+        "city": "Mckayberg",
+        "state": "California",
+        "zip": "96859"
+    },
+    "contact": {
+        "phone": "786-886-0622x1006",
+        "servicePhone": "800099454"
+    },
+    "birthday": "1943-27-07",
+    "ip": "73.111.155.207",
+    "foo": "bar",
+    "profile": {
+        "about": "Person method behavior threat live data partner fill. In somebody away happy type account general. Perhaps else of center early require beyond.\nCollection hospital yes simple.",
+        "bio": "Always middle also customer pay citizen fact. Onto window east book event by. Speak last job partner these."
+    },
+    "currency": [
+        "IMP",
+        "Manx pound"
+    ]
+}
