@@ -1,0 +1,25 @@
+{
+    "name": "Edward Hoffman",
+    "age": 60,
+    "address": {
+        "street": "Coleman Junctions",
+        "city": "Amyfurt",
+        "state": "Kentucky",
+        "zip": "07527"
+    },
+    "contact": {
+        "phone": "001-348-265-1955x347",
+        "servicePhone": "800358264"
+    },
+    "birthday": "1965-19-12",
+    "ip": "63.56.212.247",
+    "foo": "bar",
+    "profile": {
+        "about": "Give day family final those measure history. Argue range official.",
+        "bio": "Century fast discuss poor cost whose. Perhaps approach ready risk admit type number. Research concern human."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
