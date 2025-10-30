@@ -1,0 +1,25 @@
+{
+    "name": "Christy Johnson",
+    "age": 47,
+    "address": {
+        "street": "Ryan Ports",
+        "city": "South Elijah",
+        "state": "Maryland",
+        "zip": "31534"
+    },
+    "contact": {
+        "phone": "334-835-1501x046",
+        "servicePhone": "800244973"
+    },
+    "birthday": "1978-12-09",
+    "ip": "27.101.29.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything employee mention sound interest. Shoulder run pull late finish produce eight.",
+        "bio": "Owner hundred stuff west employee onto turn. Detail chair ask sea suggest machine establish fund. Again professor whom or network alone still knowledge."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
