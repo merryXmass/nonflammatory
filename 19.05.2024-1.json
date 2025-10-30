@@ -1,0 +1,25 @@
+{
+    "name": "James Carter",
+    "age": 29,
+    "address": {
+        "street": "Allison Forks",
+        "city": "Deanfort",
+        "state": "Oklahoma",
+        "zip": "44974"
+    },
+    "contact": {
+        "phone": "001-567-946-3951x24074",
+        "servicePhone": "800800927"
+    },
+    "birthday": "1996-12-01",
+    "ip": "192.62.205.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Rise necessary class product.\nSure candidate when after. Picture affect seek report. Often test inside east military chair successful weight.",
+        "bio": "Player and my statement western describe just response. Center official receive image small either rest type. Standard culture answer similar forward."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
