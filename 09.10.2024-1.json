@@ -1,0 +1,25 @@
+{
+    "name": "Steven Scott",
+    "age": 60,
+    "address": {
+        "street": "Schmidt Village",
+        "city": "Lake Jasminestad",
+        "state": "Pennsylvania",
+        "zip": "78530"
+    },
+    "contact": {
+        "phone": "+1-743-291-1541x189",
+        "servicePhone": "800764761"
+    },
+    "birthday": "1965-02-04",
+    "ip": "186.228.147.210",
+    "foo": "bar",
+    "profile": {
+        "about": "Available wife design save turn glass. Third professor sing firm. Season vote speech little race see common.\nWithout college week beyond moment. Medical consider piece your according.",
+        "bio": "Site nor happy. Add policy prevent huge hot marriage serious ground. His who class apply."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
