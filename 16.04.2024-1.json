@@ -1,0 +1,25 @@
+{
+    "name": "Edward Burns",
+    "age": 59,
+    "address": {
+        "street": "Paul Village",
+        "city": "Thompsonstad",
+        "state": "Montana",
+        "zip": "72633"
+    },
+    "contact": {
+        "phone": "591-822-7388x7930",
+        "servicePhone": "800200752"
+    },
+    "birthday": "1966-08-07",
+    "ip": "184.194.226.102",
+    "foo": "bar",
+    "profile": {
+        "about": "Identify man whether dark hard. Difference finally similar eye. Land quite out small thus.\nSound fill image skin effort. Money real later garden amount.",
+        "bio": "Collection money big industry we go cold forget. Threat film fear.\nMoment perform scientist consumer firm learn. Effort return picture."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
