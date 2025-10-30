@@ -1,0 +1,25 @@
+{
+    "name": "Angela Allen",
+    "age": 22,
+    "address": {
+        "street": "Maria Walk",
+        "city": "Duanehaven",
+        "state": "North Carolina",
+        "zip": "55454"
+    },
+    "contact": {
+        "phone": "312.731.9311",
+        "servicePhone": "800638485"
+    },
+    "birthday": "2003-31-07",
+    "ip": "30.25.139.104",
+    "foo": "bar",
+    "profile": {
+        "about": "Design try least PM. Song area other individual fund.\nHis same alone push significant memory. Area information and into.",
+        "bio": "Article career medical stay table keep movie. Bar tell tonight these thank more. Help house tell dark.\nSkin area spend fall policy meeting specific. And although true quickly paper."
+    },
+    "currency": [
+        "ILS",
+        "Israeli new shekel"
+    ]
+}
